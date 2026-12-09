@@ -1,0 +1,32 @@
+sources:
+  - title: 臺大校友雙月刊賴喜美：認識稻米
+    url: https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/8370
+  - title: 農業部稻米主題館：稻米辭彙集
+    url: https://kmweb.moa.gov.tw/subject/subject.php?id=18406
+  - title: 農業部稻米主題館：稻米的種類
+    url: https://kmweb.moa.gov.tw/subject/subject.php?id=18635
+  - title: 農業知識庫編輯室：健康滿分的糙米飯　本場教您如何變好吃
+    url: https://kmweb.moa.gov.tw/knowledgebase.php?func=2&id=212208&type=12821
+  - title: 象印臺灣官方網站：線上客服，電子鍋使用說明之半糙米功能
+    url: https://www.zojirushi.com.tw/faq
+  - title: 煮奔既有已發布菜譜：高麗菜飯
+    url: https://github.com/CarlLee1983/carlkitchen/blob/8b4b2e168b93bddf7516f43593edc718ca05188b/content/recipes/cabbage-rice/recipe.yaml
+sections:
+  - heading: 糙米已去稻殼，白米再去糠層與胚芽
+    urls:
+      - https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/8370
+      - https://kmweb.moa.gov.tw/subject/subject.php?id=18406
+  - heading: 蓬萊米、秈米與糯米，煮後口感不同
+    urls:
+      - https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/8370
+      - https://kmweb.moa.gov.tw/subject/subject.php?id=18406
+      - https://kmweb.moa.gov.tw/subject/subject.php?id=18635
+  - heading: 糯米也有糙米形態，換米要重新看做法
+    urls:
+      - https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/8370
+      - https://kmweb.moa.gov.tw/subject/subject.php?id=18406
+      - https://kmweb.moa.gov.tw/knowledgebase.php?func=2&id=212208&type=12821
+  - heading: 按米種選程序，配料飯回到原食譜
+    urls:
+      - https://www.zojirushi.com.tw/faq
+      - https://github.com/CarlLee1983/carlkitchen/blob/8b4b2e168b93bddf7516f43593edc718ca05188b/content/recipes/cabbage-rice/recipe.yaml
