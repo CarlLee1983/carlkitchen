@@ -1,0 +1,113 @@
+title: 割包
+summary: 對折蒸餅夾滷五花肉、炒酸菜、花生粉和香菜，餅皮鬆軟，肉帶醬香，酸菜解膩。做 8 個，適合當正餐或尾牙上桌。
+servings: 4
+category: 主食
+dishKinds: []
+classificationReason: 中筋麵粉做成對折蒸餅，夾滷五花肉與配料，單吃即可成一餐，歸主食，不設料理主角與配餐角色。
+draft: false
+mealCandidate: false
+vegetable: false
+protein: false
+timeMinutes: 95
+tags: [麵食, 台式小吃, 尾牙]
+aliases: [刈包, 虎咬豬]
+ingredients:
+  - name: 五花肉
+    amount: { value: 600, unit: g }
+    note: 切成 8 塊，厚約 1.5 公分、寬約 8 公分
+    group: 滷肉
+  - name: 醬油
+    amount: { value: 80, unit: ml }
+    group: 滷肉
+  - name: 米酒
+    amount: { value: 2, unit: 大匙 }
+    group: 滷肉
+  - name: 糖
+    amount: { value: 1.5, unit: 大匙 }
+    group: 滷肉
+  - name: 水
+    amount: { value: 720, unit: ml }
+    group: 滷肉
+  - name: 八角
+    amount: { value: 2, unit: 顆 }
+    group: 滷肉
+  - name: 桂皮
+    amount: { value: 1, unit: 根 }
+    note: 可省略
+    group: 滷肉
+  - name: 中筋麵粉
+    amount: { value: 300, unit: g }
+    group: 餅皮
+  - name: 即溶乾酵母
+    amount: { value: 3, unit: g }
+    note: 約 1 茶匙
+    group: 餅皮
+  - name: 泡打粉
+    amount: { value: 4, unit: g }
+    note: 約 1 茶匙
+    group: 餅皮
+  - name: 細砂糖
+    amount: { value: 1, unit: 茶匙 }
+    group: 餅皮
+  - name: 溫水
+    amount: { value: 155, unit: ml }
+    note: 微溫不燙手
+    group: 餅皮
+  - name: 酸菜
+    amount: { value: 1, unit: 棵 }
+    note: 切碎
+    group: 炒酸菜
+  - name: 大蒜
+    amount: { value: 1, unit: 瓣 }
+    note: 切碎
+    group: 炒酸菜
+  - name: 食用油
+    amount: { value: 2, unit: 大匙 }
+    group: 炒酸菜
+  - name: 醬油
+    amount: { value: 2, unit: 大匙 }
+    group: 炒酸菜
+  - name: 糖
+    amount: { value: 1, unit: 大匙 }
+    group: 炒酸菜
+  - name: 含糖花生粉
+    amount: { value: 120, unit: ml }
+    group: 配料
+  - name: 香菜
+    amount: { value: 2, unit: 棵 }
+    note: 切段
+    group: 配料
+steps:
+  - text: 五花肉切成 8 塊，放入清水鍋煮滾汆燙 5 分鐘，撈起沖洗乾淨。
+    image:
+      src: ./step-1.webp
+      alt: 砧板上八塊切好的五花肉，旁邊一把菜刀
+  - text: 五花肉放入鍋中，加醬油、米酒、糖、水、八角和桂皮，煮滾後轉小火滷 40 分鐘，滷到筷子能輕鬆夾起、肉質軟嫩。
+  - text: 滷肉的同時做餅皮。中筋麵粉、即溶乾酵母、泡打粉和細砂糖拌勻，分次加入溫水拌成糰，揉到表面光滑，蓋上濕布靜置 10 分鐘再揉勻。
+    image:
+      src: ./step-3.webp
+      alt: 盆中一團揉好的光滑麵糰，旁邊一小堆中筋麵粉
+  - text: 麵糰分成 8 等份搓圓，逐一擀成長橢圓形，中央墊一小張烘焙紙後對折成半圓。
+    image:
+      src: ./step-4.webp
+      alt: 砧板上一片擀好的橢圓麵皮，旁邊幾顆小麵糰和一支擀麵棍
+  - text: 生胚排入墊了烘焙紙的蒸籠，彼此留空隙，蓋上蓋子靜置約 30 分鐘，膨到原來的 1.3 到 1.5 倍、輕按緩慢回彈即可。
+  - text: 蒸籠放上裝冷水的鍋，大火加熱；水滾後轉中小火蒸 10 分鐘，關火後蓋子先不開，靜置 3 分鐘。
+    image:
+      src: ./step-6.webp
+      alt: 蒸籠中八個蒸好的白色對折餅皮，彼此留著空隙
+  - text: 炒鍋倒入食用油，小火炒香大蒜，下酸菜翻炒 1 分鐘，加醬油和糖，轉中小火續炒 8 到 10 分鐘，炒到油潤、不泡在湯水裡。
+    image:
+      src: ./step-7.webp
+      alt: 炒鍋中炒好的酸菜碎，帶著油光
+  - text: 取出餅皮中的烘焙紙，趁熱揭開，依序夾入香菜、一塊滷五花肉、炒酸菜，最後撒上含糖花生粉。
+    image:
+      src: ./step-8.webp
+      alt: 一個揭開的白色餅皮，依序夾著香菜、滷五花肉、炒酸菜和花生粉
+hero:
+  src: ./hero.webp
+  alt: 白色圓瓷盤中兩個割包，對折餅皮夾著滷五花肉、炒酸菜、花生粉和香菜
+ingredientsPhoto:
+  src: ./ingredients.webp
+  alt: 一塊五花肉、一棵酸菜、兩棵香菜、一堆中筋麵粉，以及分裝在小碟中的八角、桂皮、花生粉、醬油和糖
+tip: 花生粉最後撒、放在最上層，比較不會被肉汁泡軟；餅皮和滷肉可分開保存，要吃時各自加熱再夾。
