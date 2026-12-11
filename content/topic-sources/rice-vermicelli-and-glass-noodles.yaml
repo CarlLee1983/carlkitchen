@@ -1,0 +1,43 @@
+sources:
+  - title: 食藥署市售包裝米粉絲產品標示規定
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636694171683314006
+  - title: 食藥署食品標示法規指引手冊，市售包裝米粉絲
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057139719594572&type=2#page=174
+  - title: 永盛米粉：米粉、水粉、炊粉的名稱與製程
+    url: https://www.yungshen.com/article_d.php?id=473&lang=tw&tb=3
+  - title: 白鶴牌炊粉成分說明
+    url: https://isun.hc.net.tw/hg5400478/product-detail.php?nid=3
+  - title: 龍口純綠豆粉絲成分
+    url: https://www.longkow.com/products/7256
+  - title: 龍口 QUICK 粉絲成分
+    url: https://www.longkow.com/products/8185
+  - title: 煮奔既有菜譜：鮮蝦粉絲煲
+    url: https://github.com/CarlLee1983/carlkitchen/blob/41a0598b179f2375b1c6a9d95dd728ce8463263d/content/recipes/shrimp-glass-noodles/recipe.yaml
+  - title: 永盛細米粉產品與烹調說明
+    url: https://www.yungshen.com/product_d.php?id=407&lang=tw&tb=1
+  - title: 永盛粗米粉產品與烹調說明
+    url: https://www.yungshen.com/product_d.php?id=323&lang=tw&tb=1
+  - title: 楊桃美食網：金瓜炒米粉
+    url: https://www.ytower.com.tw/recipe/G01-0861
+  - title: 煮奔既有菜譜：金瓜炒米粉
+    url: https://github.com/CarlLee1983/carlkitchen/blob/41a0598b179f2375b1c6a9d95dd728ce8463263d/content/recipes/pumpkin-fried-rice-vermicelli/recipe.yaml
+sections:
+  - heading: 米粉和調合米粉的含米量
+    urls:
+      - https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636694171683314006
+      - https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057139719594572&type=2#page=174
+  - heading: 炊粉有時是做法，有時是商品名稱
+    urls:
+      - https://www.yungshen.com/article_d.php?id=473&lang=tw&tb=3
+      - https://isun.hc.net.tw/hg5400478/product-detail.php?nid=3
+  - heading: 冬粉要看用了哪種澱粉
+    urls:
+      - https://www.longkow.com/products/7256
+      - https://www.longkow.com/products/8185
+      - https://github.com/CarlLee1983/carlkitchen/blob/41a0598b179f2375b1c6a9d95dd728ce8463263d/content/recipes/shrimp-glass-noodles/recipe.yaml
+  - heading: 下鍋前讀這一包的煮法
+    urls:
+      - https://www.yungshen.com/product_d.php?id=407&lang=tw&tb=1
+      - https://www.yungshen.com/product_d.php?id=323&lang=tw&tb=1
+      - https://www.ytower.com.tw/recipe/G01-0861
+      - https://github.com/CarlLee1983/carlkitchen/blob/41a0598b179f2375b1c6a9d95dd728ce8463263d/content/recipes/pumpkin-fried-rice-vermicelli/recipe.yaml
