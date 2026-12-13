@@ -11,13 +11,13 @@ protein: true
 timeMinutes: 25
 tags: [家常菜, 台灣小吃]
 ingredients:
-  - { name: 泰國蝦, amount: { value: 100, unit: g }, note: 原料標示 1斤 }
-  - { name: 鹽, amount: { value: 100, unit: g }, note: 原料標示 少許 }
-  - { name: 味素, amount: { value: 100, unit: g }, note: 原料標示 少許 }
-  - { name: 胡椒粉, amount: { value: 100, unit: g }, note: 原料標示 少許 }
-  - { name: 肉桂粉, amount: { value: 100, unit: g }, note: 原料標示 少許 }
-  - { name: 辣椒粉, amount: { value: 100, unit: g }, note: 原料標示 少許 }
-  - { name: 米酒, amount: { value: 100, unit: g }, note: 原料標示 適量 }
+  - { name: 泰國蝦, amount: { value: 600, unit: g } }
+  - { name: 鹽, group: 調味, note: 少許 }
+  - { name: 味素, group: 調味, note: 少許 }
+  - { name: 胡椒粉, group: 調味, note: 少許 }
+  - { name: 肉桂粉, group: 調味, note: 少許 }
+  - { name: 辣椒粉, group: 調味, note: 少許 }
+  - { name: 米酒, group: 調味 }
 steps:
   - text: "將胡椒粉、辣椒粉、肉桂粉、鹽、味素、酒放入鼎中攪拌，加入蝦子，加熱沸騰後，攪拌均勻瀝乾、刮渣，關小火烘乾即可"
     image:
