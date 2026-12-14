@@ -11,10 +11,10 @@ protein: false
 timeMinutes: 45
 tags: [家常菜, 台灣小吃]
 ingredients:
-  - { name: 中筋麵粉, amount: { value: 100, unit: g }, note: 原料標示 600公克 }
-  - { name: 鹽, amount: { value: 100, unit: g }, note: 原料標示 5公克 }
-  - { name: 細砂糖, amount: { value: 100, unit: g }, note: 原料標示 30公克 }
-  - { name: 溫水, amount: { value: 100, unit: g }, note: 原料標示 380㏄ }
+  - { name: 中筋麵粉, amount: { value: 600, unit: g } }
+  - { name: 鹽, amount: { value: 5, unit: g } }
+  - { name: 細砂糖, amount: { value: 30, unit: g } }
+  - { name: 溫水, amount: { value: 380, unit: ml } }
 steps:
   - text: "將中筋麵粉過篩入大盆中，加入細砂糖和鹽稍微拌勻，倒入約70℃溫水後以桿麵棍或筷子拌勻。"
     image:
