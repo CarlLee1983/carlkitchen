@@ -1,0 +1,31 @@
+sources:
+  - title: "農業部水產試驗所：文蛤蒸蛋"
+    url: "https://www.tfrin.gov.tw/theme_data.php?id=378&theme=recipe"
+  - title: "農業部產銷履歷網：肉絲蒸蛋"
+    url: "https://taft.moa.gov.tw/cp-1050-1662-e1c0b-1.html"
+  - title: "農業部水產試驗所：樹子蒸吳郭魚"
+    url: "https://www.tfrin.gov.tw/theme_data.php?id=406&theme=recipe"
+  - title: "農業部臺東區農業改良場《輕輕鬆鬆美味上桌》第三頁"
+    url: "https://www.ttdares.gov.tw/upload/ttdares/files/web_structure/7019/13.pdf#page=3"
+  - title: "美國 FoodSafety.gov：家庭烹調最低內部溫度"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+sections:
+  - heading: 蒸蛋先看蛋液倒得多深
+    urls:
+      - "https://www.tfrin.gov.tw/theme_data.php?id=378&theme=recipe"
+      - "https://taft.moa.gov.tw/cp-1050-1662-e1c0b-1.html"
+      - "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - heading: 整尾魚看背肉厚度和下鍋時機
+    urls:
+      - "https://www.tfrin.gov.tw/theme_data.php?id=406&theme=recipe"
+      - "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - heading: 蒸絞肉時把份量和厚度分開看
+    urls:
+      - "https://www.ttdares.gov.tw/upload/ttdares/files/web_structure/7019/13.pdf#page=3"
+      - "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - heading: 同一口鍋分批上桌
+    urls:
+      - "https://www.tfrin.gov.tw/theme_data.php?id=378&theme=recipe"
+      - "https://www.tfrin.gov.tw/theme_data.php?id=406&theme=recipe"
+      - "https://www.ttdares.gov.tw/upload/ttdares/files/web_structure/7019/13.pdf#page=3"
+      - "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
