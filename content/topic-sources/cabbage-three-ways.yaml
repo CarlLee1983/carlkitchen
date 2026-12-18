@@ -1,0 +1,20 @@
+sources:
+  - title: 楊桃美食網：大廚教你炒高麗菜
+    url: https://www.ytower.com.tw/videos/mov-2028
+  - title: 新北市客家文化典藏資料庫：高麗菜封
+    url: https://www.hakka-portal.ntpc.gov.tw/article/%E9%AB%98%EF%A6%88%E8%8F%9C%E5%B0%81080213281798701065
+  - title: 高雄市美濃區南隆國中供稿：高麗菜封
+    url: https://www.foodiedu.org/news/1618
+  - title: 食譜自由配：高麗菜飯
+    url: https://food.ltn.com.tw/article/2944
+sections:
+  - heading: 清炒高麗菜
+    urls:
+      - https://www.ytower.com.tw/videos/mov-2028
+  - heading: 高麗菜大塊燉煮
+    urls:
+      - https://www.hakka-portal.ntpc.gov.tw/article/%E9%AB%98%EF%A6%88%E8%8F%9C%E5%B0%81080213281798701065
+      - https://www.foodiedu.org/news/1618
+  - heading: 高麗菜和白米一起炊煮
+    urls:
+      - https://food.ltn.com.tw/article/2944
