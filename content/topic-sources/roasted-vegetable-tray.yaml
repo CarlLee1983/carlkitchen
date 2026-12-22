@@ -1,0 +1,25 @@
+sources:
+  - title: Love and Lemons：Roasted Vegetables
+    url: https://www.loveandlemons.com/roasted-vegetables/
+  - title: Good Food：Roasted vegetables
+    url: https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
+  - title: Good Food：Roasted courgette
+    url: https://www.bbcgoodfood.com/us/recipes/roasted-courgette
+sections:
+  - heading: 紅蘿蔔切塊，花椰菜分小朵
+    urls:
+      - https://www.loveandlemons.com/roasted-vegetables/
+      - https://www.bbcgoodfood.com/us/recipes/roasted-courgette
+  - heading: 烤盤上留空間
+    urls:
+      - https://www.loveandlemons.com/roasted-vegetables/
+      - https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
+  - heading: 同時進爐，熟的先拿出來
+    urls:
+      - https://www.loveandlemons.com/roasted-vegetables/
+      - https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
+      - https://www.bbcgoodfood.com/us/recipes/roasted-courgette
+  - heading: 烤好之後再搭配其他料理
+    urls:
+      - https://www.loveandlemons.com/roasted-vegetables/
+      - https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
