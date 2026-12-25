@@ -1,0 +1,27 @@
+sources:
+  - title: 楊桃美食網：蔥油餅麵糰
+    url: https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=G02-1161
+  - title: 楊桃美食網：胡椒蝦
+    url: https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=B03-211
+  - title: King Arthur Baking：How to reduce a recipe
+    url: https://www.kingarthurbaking.com/blog/2020/11/23/how-to-reduce-a-recipe
+  - title: Love and Lemons：Roasted Vegetables
+    url: https://www.loveandlemons.com/roasted-vegetables/
+  - title: Good Food：Roasted vegetables
+    url: https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
+sections:
+  - heading: 材料先按份數換算
+    urls:
+      - https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=G02-1161
+      - https://www.kingarthurbaking.com/blog/2020/11/23/how-to-reduce-a-recipe
+  - heading: 少許和適量保留原來的意思
+    urls:
+      - https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=B03-211
+  - heading: 改用小烤模時看底面積
+    urls:
+      - https://www.kingarthurbaking.com/blog/2020/11/23/how-to-reduce-a-recipe
+  - heading: 烤盤上少放一些，時間另外判斷
+    urls:
+      - https://www.kingarthurbaking.com/blog/2020/11/23/how-to-reduce-a-recipe
+      - https://www.loveandlemons.com/roasted-vegetables/
+      - https://www.bbcgoodfood.com/recipes/easy-roasted-vegetables
