@@ -1,0 +1,29 @@
+sources:
+  - title: Whirlpool：How to use an oven
+    url: https://www.whirlpool.com/blog/kitchen/how-to-use-an-oven.html
+  - title: King Arthur Baking：Neapolitan-Style Pizza Crust
+    url: https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-crust-recipe
+  - title: King Arthur Baking：Crispy Cheesy Pan Pizza
+    url: https://www.kingarthurbaking.com/recipes/crispy-cheesy-pan-pizza-recipe
+  - title: Just One Cookbook：Miso Salmon
+    url: https://www.justonecookbook.com/miso-salmon/
+  - title: FoodSafety.gov：Safe Minimum Internal Temperature Chart
+    url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+sections:
+  - heading: 預熱時要加熱哪些東西
+    urls:
+      - https://www.whirlpool.com/blog/kitchen/how-to-use-an-oven.html
+      - https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-crust-recipe
+      - https://www.kingarthurbaking.com/recipes/crispy-cheesy-pan-pizza-recipe
+  - heading: 上下火與熱風怎麼選
+    urls:
+      - https://www.whirlpool.com/blog/kitchen/how-to-use-an-oven.html
+      - https://www.justonecookbook.com/miso-salmon/
+  - heading: 烤盤放哪一層
+    urls:
+      - https://www.whirlpool.com/blog/kitchen/how-to-use-an-oven.html
+      - https://www.kingarthurbaking.com/recipes/crispy-cheesy-pan-pizza-recipe
+  - heading: 上色與熟度分開查看
+    urls:
+      - https://www.justonecookbook.com/miso-salmon/
+      - https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
