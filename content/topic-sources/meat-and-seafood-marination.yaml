@@ -1,0 +1,95 @@
+sources:
+  - title: "Serious Eats：A Guide to Cornstarch"
+    url: https://www.seriouseats.com/what-is-cornstarch-5324865
+  - title: "Serious Eats：Wok Skills 101: Passing-Through"
+    url: https://www.seriouseats.com/wok-skills-101-passing-through-basics-5223284
+  - title: "The Woks of Life：How to Velvet Chicken"
+    url: https://thewoksoflife.com/how-to-velvet-chicken-stir-fry/
+  - title: "科技大觀園：太白粉是麵粉洗剩的物質？"
+    url: https://scitechvista.nat.gov.tw/Article/c000008/detail?ID=9ecc54bd-dff6-4552-9b91-2d895a84bf51
+  - title: "Joyce：青椒炒肉絲"
+    url: https://icook.tw/recipes/351442
+  - title: "The Woks of Life：Beef Lo Mein"
+    url: https://thewoksoflife.com/beef-lo-mein/
+  - title: "The Woks of Life：How to Velvet Beef"
+    url: https://thewoksoflife.com/prepare-beef-for-stir-fry/
+  - title: "楊桃美食：蔥爆牛肉（21）"
+    url: https://www.ytower.com.tw/recipe/A01-1253
+  - title: "China Sichuan Food：Kung Pao Chicken"
+    url: https://www.chinasichuanfood.com/kung-pao-chicken/
+  - title: "李德全：蔥爆里肌肉片"
+    url: https://www.ytower.com.tw/videos/mov-1043
+  - title: "愛料理官方品牌廚房：沙茶羊肉"
+    url: https://icook.tw/recipes/289220
+  - title: "農業部鴨主題館：薑炒鴨肉片"
+    url: https://kmweb.moa.gov.tw/subject/subject.php?id=13737
+  - title: "Serious Eats：An Introduction to Water-Velveting"
+    url: https://www.seriouseats.com/chinese-velveting-101-introduction-water-velveting
+  - title: "The Woks of Life：How to Prepare Shrimp"
+    url: https://thewoksoflife.com/how-to-prepare-shrimp/
+  - title: "楊桃美食：酥炸鮮魷圈"
+    url: https://www.ytower.com.tw/recipe/B04-0518
+  - title: "楊桃美食：炒豬肝不再又乾又硬了"
+    url: https://www.ytower.com.tw/videos/mov-3658
+  - title: "浦維老師的料理廚房：彩蔬腰花"
+    url: https://icook.tw/recipes/390699/
+  - title: "Tin's Cooking Journal：宮保田雞腿"
+    url: https://hongwt1015.wixsite.com/tinscookingjournal/post/%E5%AE%AE%E4%BF%9D%E7%94%B0%E9%9B%9E%E8%85%BF
+  - title: "臺灣疾病管制署：人畜共通傳染病臨床指引 第七十二章"
+    url: https://www.cdc.gov.tw/uploads/files/75e38fd8-f460-40cc-bdd2-a366be3f4abf.pdf#page=226
+  - title: "FoodSafety.gov：4 Steps to Food Safety"
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  - title: "美國 FDA：Handling Food Safely While Eating Outdoors"
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors
+  - title: "臺灣食藥署：預防食品中毒五要二不原則"
+    url: https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1592&r=1564069538&tid=5416
+  - title: "FoodSafety.gov：Safe Minimum Internal Temperature Chart"
+    url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  - title: "深圳市市場監督管理局：食用蛙飲食提醒（食安段落）"
+    url: https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/kpxt/content/post_7831094.html
+sections:
+  - heading: 醃料、蛋液和粉類各有什麼用途
+    urls:
+      - https://www.seriouseats.com/what-is-cornstarch-5324865
+      - https://www.seriouseats.com/wok-skills-101-passing-through-basics-5223284
+      - https://thewoksoflife.com/how-to-velvet-chicken-stir-fry/
+      - https://scitechvista.nat.gov.tw/Article/c000008/detail?ID=9ecc54bd-dff6-4552-9b91-2d895a84bf51
+      - https://www.ytower.com.tw/recipe/B04-0518
+  - heading: 豬肉絲、牛肉絲和雞肉丁
+    urls:
+      - https://icook.tw/recipes/351442
+      - https://thewoksoflife.com/beef-lo-mein/
+      - https://thewoksoflife.com/prepare-beef-for-stir-fry/
+      - https://www.ytower.com.tw/recipe/A01-1253
+      - https://www.chinasichuanfood.com/kung-pao-chicken/
+      - https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+      - https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  - heading: 里肌肉片、羊肉片和鴨胸肉片
+    urls:
+      - https://www.ytower.com.tw/videos/mov-1043
+      - https://icook.tw/recipes/289220
+      - https://kmweb.moa.gov.tw/subject/subject.php?id=13737
+      - https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+      - https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  - heading: 魚片、蝦仁和魷魚
+    urls:
+      - https://www.seriouseats.com/chinese-velveting-101-introduction-water-velveting
+      - https://thewoksoflife.com/how-to-prepare-shrimp/
+      - https://www.ytower.com.tw/recipe/B04-0518
+      - https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  - heading: 豬肝、腰花和田雞腿
+    urls:
+      - https://www.ytower.com.tw/videos/mov-3658
+      - https://icook.tw/recipes/390699/
+      - https://hongwt1015.wixsite.com/tinscookingjournal/post/%E5%AE%AE%E4%BF%9D%E7%94%B0%E9%9B%9E%E8%85%BF
+      - https://www.cdc.gov.tw/uploads/files/75e38fd8-f460-40cc-bdd2-a366be3f4abf.pdf#page=226
+      - https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+      - https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1592&r=1564069538&tid=5416
+      - https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/kpxt/content/post_7831094.html
+  - heading: 醃好的食材怎麼放，何時才算煮熟
+    urls:
+      - https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+      - https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors
+      - https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1592&r=1564069538&tid=5416
+      - https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+      - https://www.seriouseats.com/wok-skills-101-passing-through-basics-5223284
